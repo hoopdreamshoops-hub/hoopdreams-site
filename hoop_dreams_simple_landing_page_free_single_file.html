@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HoopDreams</title>
+  <meta name="description" content="HoopDreams — elevating hoops culture through storytelling, highlights, and community." />
+  <meta property="og:title" content="HoopDreams" />
+  <meta property="og:description" content="Elevating hoops culture through storytelling, highlights, and community." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://em-content.zobj.net/source/apple/391/basketball_1f3c0.png" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🏀</text></svg>">
+  <style>
+    :root{
+      --bg:#0b0b10; /* deep space */
+      --card:#12121a; /* card surface */
+      --text:#eaeaf2; /* primary text */
+      --muted:#a8adbd; /* secondary text */
+      --accent:#ff6b00; /* hoop orange */
+      --accent2:#7c4dff; /* galaxy purple */
+      --maxw: 980px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 80% -10%, rgba(124,77,255,.20), transparent 60%),
+                  radial-gradient(900px 500px at 10% 110%, rgba(255,107,0,.18), transparent 60%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.6;
+      display:flex; align-items:center; justify-content:center; padding:40px 16px;
+    }
+    .wrap{width:100%; max-width:var(--maxw)}
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      backdrop-filter: blur(6px);
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:24px; padding:28px; box-shadow: 0 10px 30px rgba(0,0,0,.45);
+    }
+    header{display:flex; align-items:center; gap:16px; margin-bottom:12px}
+    .logo{width:56px; height:56px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, var(--accent), var(--accent2)); box-shadow: 0 6px 20px rgba(255,107,0,.35)}
+    .logo span{font-size:30px}
+    h1{font-size: clamp(28px, 3.2vw, 40px); margin:0}
+    .sub{color:var(--muted); margin:6px 0 0}
+
+    .mission{
+      margin:18px 0 22px; font-size: clamp(16px, 1.7vw, 18px); color: #f1f1f6;
+    }
+
+    .links{display:grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap:12px; margin-top:12px}
+    .btn{
+      display:flex; align-items:center; justify-content:center; gap:10px; padding:14px 16px; border:1px solid rgba(255,255,255,.12);
+      border-radius:14px; background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      color:var(--text); text-decoration:none; font-weight:600; letter-spacing:.2px; transition: transform .12s ease, border-color .12s ease;
+    }
+    .btn:hover{ transform: translateY(-2px); border-color: rgba(255,255,255,.24)}
+    .btn small{opacity:.8; font-weight:500}
+
+    .email{
+      margin-top:22px; display:flex; flex-wrap:wrap; gap:10px
+    }
+    .email input{ flex:1; min-width:220px; padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.03); color:var(--text)}
+    .email button{ padding:12px 18px; border-radius:12px; border:1px solid rgba(255,255,255,.16); background:var(--accent); color:white; font-weight:700; cursor:pointer }
+    .email button:hover{ filter:brightness(1.05)}
+
+    footer{margin-top:20px; color:var(--muted); font-size:14px}
+    .hr{height:1px; background:linear-gradient(90deg, transparent, rgba(255,255,255,.12), transparent); border:0; margin:22px 0}
+
+    /* accessibility */
+    a:focus-visible, button:focus-visible, input:focus-visible{ outline:2px solid var(--accent2); outline-offset:2px }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" role="region" aria-label="HoopDreams landing">
+      <header>
+        <div class="logo" aria-hidden="true"><span>🏀</span></div>
+        <div>
+          <h1>HoopDreams</h1>
+          <p class="sub">Stories, highlights, and community for hoopers everywhere.</p>
+        </div>
+      </header>
+
+      <p class="mission"><strong>Our Mission:</strong> <span id="mission-text">We elevate basketball culture by telling authentic stories, creating cinematic highlights, and building a community where players and fans grow together.</span></p>
+
+      <div class="links" aria-label="Social links">
+        <a class="btn" href="https://instagram.com/hoopdreams" target="_blank" rel="noopener"><span>📸</span> Instagram <small>@hoopdreams</small></a>
+        <a class="btn" href="https://www.tiktok.com/@hoopdreams" target="_blank" rel="noopener"><span>🎵</span> TikTok <small>@hoopdreams</small></a>
+        <a class="btn" href="https://www.youtube.com/@hoopdreams" target="_blank" rel="noopener"><span>▶️</span> YouTube <small>@hoopdreams</small></a>
+        <a class="btn" href="https://x.com/hoopdreams" target="_blank" rel="noopener"><span>🐦</span> X/Twitter <small>@hoopdreams</small></a>
+        <a class="btn" href="mailto:team@hoopdreams.com"><span>✉️</span> Email <small>team@hoopdreams.com</small></a>
+        <a class="btn" href="/press-kit.pdf"><span>📎</span> Press Kit <small>PDF</small></a>
+      </div>
+
+      <hr class="hr" />
+
+      <form class="email" action="https://formspree.io/f/your-form-id" method="POST">
+        <input aria-label="Your email" type="email" name="email" placeholder="Join the newsletter (optional)" required />
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <footer>
+        <small>© <span id="year"></span> HoopDreams. All rights reserved.</small>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
